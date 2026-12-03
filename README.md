@@ -130,7 +130,7 @@ creates their own clients'. **Clients don't pay** for the app; they use it throu
 their coach.
 
 Interested in coaching your clients with StrengthMog?
-📧 **[elvsbyt@live.com](mailto:elvsbyt@live.com?subject=StrengthMog%20coaching%20subscription)**
+📧 **[strengthmog@gmail.com](mailto:strengthmog@gmail.com?subject=StrengthMog%20coaching%20subscription)**
 
 ---
 
