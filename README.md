@@ -4,22 +4,30 @@
 
 # StrengthMog
 
-### Strength training built for coaches and the clients they train.
+### Training, food and progress in one app, with or without a coach.
 
-![version](https://img.shields.io/badge/version-2.4.2-b113e1)
-![platform](https://img.shields.io/badge/Android-6.0%2B-2c2c2c?logo=android&logoColor=white)
+![version](https://img.shields.io/badge/version-3.0.0-b113e1)
+![platform](https://img.shields.io/badge/Android-7.0%2B-2c2c2c?logo=android&logoColor=white)
 ![license](https://img.shields.io/badge/license-Proprietary-ff2e97)
 
-Coaches build workouts, assign and schedule them per client, and follow every
-session. Clients get a fast, focused app to actually train with — a weekly
-schedule, live sessions, rest timers, history, and progress charts. One offline
-catalog of **~1500 exercises**, in **English and Spanish**.
+Follow your workouts set by set, log what you eat, and watch your weight, steps
+and cardio move. Coaches plan all of it for their clients and see how it's going.
+In **English and Spanish**.
 
 **[⬇️ Download the latest release →](../../releases/latest)**
 &nbsp;·&nbsp;
-**[▶️ Or use it in your browser →](https://strengthmog.web.app/app/)**
+**[▶️ Use it in your browser →](https://strengthmog.web.app/app/)**
+&nbsp;·&nbsp;
+**[📖 See every feature explained →](https://strengthmog.web.app)**
 
 </div>
+
+<p align="center">
+  <img src="screenshots/home.webp" width="190" alt="Today: workout, weight, food, steps and cardio" />
+  <img src="screenshots/live-workout.webp" width="190" alt="Live workout" />
+  <img src="screenshots/food-diary.webp" width="190" alt="Food diary" />
+  <img src="screenshots/weight-report.webp" width="190" alt="Weight report" />
+</p>
 
 ---
 
@@ -30,83 +38,95 @@ This repository hosts the official Android builds. Grab one from the
 
 | Build | Size | Who it's for |
 |-------|------|--------------|
-| **`StrengthMog-arm64.apk`** | ~35 MB | **Almost everyone** — phones from ~2017 onward (arm64-v8a) |
-| `StrengthMog-universal.apk` | ~95 MB | Older 32-bit or non-standard devices; installs on anything |
+| **`StrengthMog-arm64.apk`** | ~45 MB | **Almost everyone**: phones from ~2017 onward (arm64-v8a) |
+| `StrengthMog-universal.apk` | ~120 MB | Older 32-bit or non-standard devices; installs on anything |
 
-**Installing the APK** (sideload):
+**Installing the APK:**
 
 1. Download the APK to your Android phone.
-2. Open it — Android will ask to allow installing from this source the first
-   time. Enable **“Install unknown apps”** for your browser/files app.
+2. Open it. Android will ask to allow installing from this source the first
+   time: enable **“Install unknown apps”** for your browser or files app.
 3. Tap **Install**, then open StrengthMog and sign in with the ID your coach
    gave you.
 
-> 🔒 StrengthMog is invite-based. You sign in with an ID created by your coach —
+From then on the app updates itself: it tells you when there's a new version and
+installs it in a couple of taps.
+
+> 🔒 StrengthMog is invite only. You sign in with an ID created by your coach:
 > see [Getting an account](#-getting-an-account).
 
-### 🍎 iPhone, iPad or desktop — no install
+### 🍎 iPhone, iPad or computer: nothing to install
 
-The full app also runs in the browser at **[strengthmog.web.app/app](https://strengthmog.web.app/app/)**
-with the same account and the same data, live sessions included. On iOS, open it
-in Safari and tap **Share → Add to Home Screen** to get a full-screen icon just
-like a native app.
+The app also runs in the browser at **[strengthmog.web.app/app](https://strengthmog.web.app/app/)**
+with the same account and the same data, live workouts included. On iPhone, open
+it in Safari and tap **Share → Add to Home Screen** to get a full-screen icon.
 
 ---
 
-## ✨ A quick look
+## 🆕 New in 3.0
 
-<p align="center">
-  <img src="screenshots/01home.png" width="190" alt="Your workouts" />
-  <img src="screenshots/03live.png" width="190" alt="Live session" />
-  <img src="screenshots/04catalog.png" width="190" alt="Exercise catalog" />
-  <img src="screenshots/06reports.png" width="190" alt="Weekly reports" />
-</p>
-<p align="center">
-  <img src="screenshots/13progression.png" width="190" alt="Strength progression" />
-  <img src="screenshots/16coach_clients.png" width="190" alt="Coach your clients" />
-</p>
+- **One app.** WeightMog is now part of StrengthMog: sign in with the same account
+  and your data is there.
+- **Today.** Your workout, weight, macros, steps and cardio on one screen.
+- **Food.** A diary with barcode scanner, calorie and macro targets, recipes, diet
+  plans, and a pantry that writes your shopping list.
+- **Cardio and steps**, next to your workouts.
+- **Home-screen widgets** for food, weight and steps.
 
 ---
 
 ## 💪 What's inside
 
-**For coaches**
-- A reusable **template library** — build once, assign to many.
-- Create accounts for your clients and **assign workouts per person**.
-- **Schedule each client's week** — a workout per weekday or a rotating cycle.
-- Review each client's **logs, weekly volume, full history, and body weight**.
-- Set **weekly workout goals** and see who's on track.
+**Train**
+- **Live workouts** with a rest timer that starts by itself, weight hints, RIR,
+  supersets, timed sets and one-side-at-a-time sets.
+- **Exercise alternatives** for when the machine is taken.
+- **Weekly or rotating schedules**, with cardio on any day.
+- **~1500 exercises** offline, with animated demos, plus your own.
+- A finished workout is **never lost without signal**: it uploads later.
 
-**For clients**
-- Get your coach's workouts and train with a dedicated **live-session screen**.
-- An auto-starting **rest timer** with haptics; adjust it on the fly.
-- Everything **logs automatically** — sets, reps, weight, and estimated 1RM.
+**Eat**
+- **Food diary** with common foods, Open Food Facts products and a barcode scanner.
+- **Your own products and recipes**, templates that fill your day, and **diet plans**
+  with a target for each kind of day.
+- **Pantry**: what you have goes down as you log, and each supermarket gets its
+  shopping list.
 
-**In the app**
-- **Workout building** — drag to reorder, warm-up sets, decimal weights,
-  per-exercise rest, and coaching notes that travel with an assigned workout.
-- **Weekly & cyclic scheduling** — give each trainee a weekday plan or a rotating
-  cycle; today's session is highlighted and a drifted cycle re-syncs in a tap.
-- **Progress & reports** — weekly workout tracker, a weekly muscle ranking with
-  medals, per-set estimated 1RM, and per-exercise progression charts.
-- **History at a glance** — a month calendar and a GitHub-style year heatmap.
-- **~1500-exercise catalog** — bundled offline (EN/ES) with animated demos,
-  equipment + muscle breakdowns, and step-by-step instructions.
-- **Make it yours** — 8 dark and 4 light themes plus a choice of fonts, applied
-  instantly across the whole app, fully localized in English and Spanish.
+**Follow your progress**
+- **PRs, estimated 1RM and charts** per exercise, sets per muscle, and a yearly **Wrapped**.
+- **Weight** with its 7-day average, cut and bulk periods, and check-ins for your coach.
+  Reads Xiaomi scales over Bluetooth (Android).
+- **Steps, cardio and food** over weeks and months.
 
 <p align="center">
-  <img src="screenshots/11theme_ocean.png" width="190" alt="Ocean Blue theme" />
-  <img src="screenshots/10palette.png" width="190" alt="Theme picker" />
-  <img src="screenshots/12theme_light.png" width="190" alt="Purple Light theme" />
+  <img src="screenshots/pantry.webp" width="190" alt="Pantry" />
+  <img src="screenshots/cardio.webp" width="190" alt="Cardio" />
+  <img src="screenshots/home-widgets.webp" width="190" alt="Home-screen widgets" />
+  <img src="screenshots/palettes.webp" width="190" alt="Colour palettes" />
 </p>
+
+**For coaches**
+- Create your clients' accounts and **build and assign their workouts**, from
+  scratch or from your templates.
+- Plan their **week, diet, targets, cardio and step goal**.
+- See their **sessions, weight, food, steps and cardio**, and chat with them.
+- Keep track of **payments**: who's due, who's late, who's paid.
+
+<p align="center">
+  <img src="screenshots/clients.webp" width="190" alt="Your clients" />
+  <img src="screenshots/client-progress.webp" width="190" alt="A client's weight" />
+  <img src="screenshots/diet-plans.webp" width="190" alt="Diet plan" />
+</p>
+
+**Make it yours:** 26 colour palettes, an app icon that follows them, a choice of
+fonts, and sections you can turn off if you don't use them.
 
 ---
 
 ## 🎟️ Getting an account
 
-StrengthMog is a **subscription for coaches** — each coach gets an account and
-provisions their own clients. **Clients don't pay**; they access the app through
+StrengthMog is a **subscription for coaches**: each coach gets an account and
+creates their own clients'. **Clients don't pay** for the app; they use it through
 their coach.
 
 Interested in coaching your clients with StrengthMog?
