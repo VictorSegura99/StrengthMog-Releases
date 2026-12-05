@@ -6,7 +6,7 @@
 
 ### Training, food and progress in one app, with or without a coach.
 
-![version](https://img.shields.io/badge/version-3.0.0-b113e1)
+![version](https://img.shields.io/badge/version-3.1.0-b113e1)
 ![platform](https://img.shields.io/badge/Android-7.0%2B-2c2c2c?logo=android&logoColor=white)
 ![license](https://img.shields.io/badge/license-Proprietary-ff2e97)
 
@@ -39,21 +39,21 @@ This repository hosts the official Android builds. Grab one from the
 | Build | Size | Who it's for |
 |-------|------|--------------|
 | **`StrengthMog-arm64.apk`** | ~45 MB | **Almost everyone**: phones from ~2017 onward (arm64-v8a) |
-| `StrengthMog-universal.apk` | ~120 MB | Older 32-bit or non-standard devices; installs on anything |
+| `StrengthMog-universal.apk` | ~121 MB | Older 32-bit or non-standard devices; installs on anything |
 
 **Installing the APK:**
 
 1. Download the APK to your Android phone.
 2. Open it. Android will ask to allow installing from this source the first
    time: enable **“Install unknown apps”** for your browser or files app.
-3. Tap **Install**, then open StrengthMog and sign in with the ID your coach
-   gave you.
+3. Tap **Install**. Then open the invite link your coach sent you: it opens the
+   app, where you choose your password. After that, sign in with your email.
 
 From then on the app updates itself: it tells you when there's a new version and
 installs it in a couple of taps.
 
-> 🔒 StrengthMog is invite only. You sign in with an ID created by your coach:
-> see [Getting an account](#-getting-an-account).
+> 🔒 StrengthMog is invite only. Your coach creates your account and sends you a
+> link to choose your password: see [Getting an account](#-getting-an-account).
 
 ### 🍎 iPhone, iPad or computer: nothing to install
 
@@ -63,7 +63,16 @@ it in Safari and tap **Share → Add to Home Screen** to get a full-screen icon.
 
 ---
 
-## 🆕 New in 3.0
+## 🆕 New in 3.1
+
+- **Calorie calculator.** How many kcal a day you burn, and a target to lose or
+  gain weight, from your weight, steps, workouts and cardio.
+- **Sign in with your email**, and invite links instead of temporary passwords.
+- **Your data and privacy.** A privacy policy, and **Download my data** for a copy
+  of everything.
+- **Similar foods**: swap a food for one with the same macros.
+
+## New in 3.0
 
 - **One app.** WeightMog is now part of StrengthMog: sign in with the same account
   and your data is there.
