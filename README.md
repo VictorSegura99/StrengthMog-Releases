@@ -6,7 +6,7 @@
 
 ### Training, food and progress in one app, with or without a coach.
 
-![version](https://img.shields.io/badge/version-3.1.1-b113e1)
+![version](https://img.shields.io/badge/version-3.2.0-b113e1)
 ![platform](https://img.shields.io/badge/Android-7.0%2B-2c2c2c?logo=android&logoColor=white)
 ![license](https://img.shields.io/badge/license-Proprietary-ff2e97)
 
